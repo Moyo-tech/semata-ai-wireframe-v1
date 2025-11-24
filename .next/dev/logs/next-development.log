@@ -1,0 +1,6 @@
+[00:00:02.026] Server  WARN     ⚠ Minimum recommended TypeScript version is v5.1.0, older versions can potentially be incompatible with Next.js. Detected: 5.0.2
+[00:00:02.139] Server  LOG      ✓ Ready in 1316ms
+[00:14:20.606] Server  LOG      ○ Compiling / ...
+[00:14:41.667] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:41.667] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:41.667] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:32100/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:32100/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763996931917}
