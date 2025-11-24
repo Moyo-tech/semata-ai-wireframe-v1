@@ -156,55 +156,6 @@ export function CandidateDetailPanel({ candidate, onClose }: CandidateDetailPane
         </div>
 
         <div className="flex-1 overflow-y-auto p-8 space-y-10">
-          {/* 5. Traits Radar Visualization */}
-          <div>
-            <SectionTitle>Traits Profile</SectionTitle>
-            <div className="flex justify-center py-8">
-              {/* Placeholder for Radar Chart - using a simple visual representation for now */}
-              <div className="relative w-64 h-56">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-48 h-48 border border-neutral-200 rounded-full opacity-20" />
-                  <div className="w-32 h-32 border border-neutral-200 rounded-full opacity-20 absolute" />
-                  <div className="w-16 h-16 border border-neutral-200 rounded-full opacity-20 absolute" />
-                </div>
-                {/* Triangle vertices */}
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 flex flex-col items-center z-10">
-                  <span className="text-xs font-bold text-neutral-900 bg-white/80 backdrop-blur-sm px-2 py-0.5 rounded-full shadow-sm border border-neutral-100 hover:scale-110 transition-transform">
-                    {candidate.traits_radar[0].label}
-                  </span>
-                  <span className="text-[10px] text-neutral-500 font-mono mt-0.5">
-                    {candidate.traits_radar[0].score}
-                  </span>
-                </div>
-                <div className="absolute bottom-0 left-0 flex flex-col items-center z-10 -translate-x-4">
-                  <span className="text-xs font-bold text-neutral-900 bg-white/80 backdrop-blur-sm px-2 py-0.5 rounded-full shadow-sm border border-neutral-100 hover:scale-110 transition-transform">
-                    {candidate.traits_radar[1].label}
-                  </span>
-                  <span className="text-[10px] text-neutral-500 font-mono mt-0.5">
-                    {candidate.traits_radar[1].score}
-                  </span>
-                </div>
-                <div className="absolute bottom-0 right-0 flex flex-col items-center z-10 translate-x-4">
-                  <span className="text-xs font-bold text-neutral-900 bg-white/80 backdrop-blur-sm px-2 py-0.5 rounded-full shadow-sm border border-neutral-100 hover:scale-110 transition-transform">
-                    {candidate.traits_radar[2].label}
-                  </span>
-                  <span className="text-[10px] text-neutral-500 font-mono mt-0.5">
-                    {candidate.traits_radar[2].score}
-                  </span>
-                </div>
-                {/* Polygon representation */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div
-                    className="w-32 h-32 bg-primary/10 border border-primary/30 rotate-12 hover:bg-primary/20 transition-colors duration-300"
-                    style={{ clipPath: "polygon(50% 0%, 0% 100%, 100% 100%)" }}
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="h-px bg-neutral-100" />
-
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* 1. Why Hire */}
             <div className="bg-success/5 rounded-xl p-5 border border-success/10">
